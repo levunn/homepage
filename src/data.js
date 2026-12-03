@@ -9,7 +9,7 @@ export const profile = {
   interests: ['Wildfire monitoring', 'Super-resolution', 'Satellite remote sensing', 'Computer vision'],
   // CVは public/CV_Yagi_Ryota.pdf を差し替えれば更新される
   cvUrl: `${process.env.PUBLIC_URL}/CV_Yagi_Ryota.pdf`,
-  email: 'ryagi [at] unr.edu',
+  email: 'ryotayagi.ry.8877 [at] gmail.com',
   links: {
     scholar: 'https://scholar.google.com/citations?user=MygjhWsAAAAJ&hl=en',
     github: 'https://github.com/levunn',
@@ -32,7 +32,7 @@ export const publications = [
     group: 'Journal Articles',
     prefix: 'J',
     items: [
-      { authors: 'R. Yagi, M. Badhan, M. Bavandpour, K. Shamsaei, D. Or, G. Bebis, N. P. Lareau, Q. Huang, H. Ebrahimian', title: 'Near-Real-Time Wildfire Segmentation and Brightness Temperature Estimation from Geostationary Satellite Imagery Using Deep Learning', venue: 'Fire', year: 2026, links: [] },
+      { authors: 'R. Yagi, M. Badhan, M. Bavandpour, K. Shamsaei, D. Or, G. Bebis, N. P. Lareau, Q. Huang, H. Ebrahimian', title: 'Near-Real-Time Wildfire Segmentation and Brightness Temperature Estimation from Geostationary Satellite Imagery Using Deep Learning', venue: 'Fire, 9(10), 445', year: 2026, links: [{ name: 'DOI', url: 'https://doi.org/10.3390/fire9100445' }] },
       { authors: 'K. Baba, S. Kodera, R. Yagi, J. Takahashi, R. Kishikawa, J. Ishida, N. Takeda', title: 'JRadiEvo: A Japanese Radiology Report Generation Model Enhanced by Evolutionary Optimization of Model Merging', venue: 'Artificial Intelligence in Medicine', year: 2026, links: [] },
     ],
   },
@@ -74,6 +74,24 @@ export const publications = [
       { authors: 'R. Yagi, M. Bavandpour, G. Bebis, D. Or, H. Ebrahimian', title: 'Near-Real-Time Monitoring of WUI Fires Using Super-Resolved GOES Imagery', venue: 'SFPE WUI Fire Engineering Summit', year: 2026, links: [] },
       { authors: 'R. Yagi, A. Iwasaki', title: 'Fault Displacement Estimation from Satellite Imagery', venue: 'ISRS', year: 2022, links: [{ name: 'PDF', url: 'https://drive.google.com/file/d/1mBeVT2yXlPOhVOeIrh_xInoib01DDjeB/view?usp=sharing' }] },
     ],
+  },
+];
+
+// 研究で公開しているサイト（ロゴは src/assets/logo/ に置く）
+export const tools = [
+  {
+    name: 'Flare Tracker',
+    desc: 'Live map of super-resolved GOES imagery and predicted fire masks, with time-series playback for recent fires.',
+    url: 'https://flaretracker.engr.unr.edu/',
+    logo: 'flaretracker',
+    button: 'Open viewer',
+  },
+  {
+    name: 'Wildfire Near-Real-Time Monitoring Project',
+    desc: 'Project page with an overview of the method and related publications.',
+    url: 'https://levunn.github.io/wildfire-monitoring-webpage/',
+    logo: 'lab',
+    button: 'Visit page',
   },
 ];
 

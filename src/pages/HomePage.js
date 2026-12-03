@@ -7,9 +7,14 @@ import { SiGooglescholar } from 'react-icons/si';
 
 import Globe from '../components/Globe';
 import profileImage from '../assets/profile/me.png';
+import flareLogo from '../assets/logo/flaretracker.png';
+import labLogo from '../assets/logo/lab_logo.svg';
+
+// data.js の logo の名前と画像ファイルの対応
+const logos = { flaretracker: flareLogo, lab: labLogo };
 import { c } from '../theme';
 import {
-  profile, me, education, publications, projects,
+  profile, me, education, publications, projects, tools,
   experience, awards, skills, service, extras,
 } from '../data';
 
@@ -94,6 +99,27 @@ function HomePage() {
               ))}
             </div>
           </div>
+        </div>
+      </Section>
+
+      {/* 公開中のサイト。ロゴ付きで目立たせる */}
+      <Section id="projects-live" title="Live Viewer & Project Page">
+        <div className="space-y-3">
+          {tools.map((t) => (
+            <div key={t.name} className="flex flex-col sm:flex-row items-center gap-5 p-5 rounded-lg"
+                 style={{ border: `1px solid ${c.line}` }}>
+              <img src={logos[t.logo]} alt={`${t.name} logo`} className="w-14 h-14 object-contain flex-shrink-0" />
+              <div className="flex-1 text-center sm:text-left">
+                <h3 className="text-lg font-semibold" style={{ color: c.text }}>{t.name}</h3>
+                <p className="text-sm" style={{ color: c.sub }}>{t.desc}</p>
+              </div>
+              <a href={t.url} target="_blank" rel="noopener noreferrer"
+                 className="text-sm font-semibold px-4 py-2 rounded-md whitespace-nowrap w-28 text-center"
+                 style={{ backgroundColor: c.fire, color: c.bg }}>
+                {t.button}
+              </a>
+            </div>
+          ))}
         </div>
       </Section>
 
