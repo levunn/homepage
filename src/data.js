@@ -33,7 +33,7 @@ export const publications = [
     prefix: 'J',
     items: [
       { authors: 'R. Yagi, M. Badhan, M. Bavandpour, K. Shamsaei, D. Or, G. Bebis, N. P. Lareau, Q. Huang, H. Ebrahimian', title: 'Near-Real-Time Wildfire Segmentation and Brightness Temperature Estimation from Geostationary Satellite Imagery Using Deep Learning', venue: 'Fire, 9(10), 445', year: 2026, links: [{ name: 'DOI', url: 'https://doi.org/10.3390/fire9100445' }] },
-      { authors: 'K. Baba, S. Kodera, R. Yagi, J. Takahashi, R. Kishikawa, J. Ishida, N. Takeda', title: 'JRadiEvo: A Japanese Radiology Report Generation Model Enhanced by Evolutionary Optimization of Model Merging', venue: 'Artificial Intelligence in Medicine', year: 2026, links: [] },
+      { authors: 'K. Baba, S. Kodera, R. Yagi, J. Takahashi, R. Kishikawa, J. Ishida, N. Takeda', title: 'JRadiEvo: A Japanese Radiology Report Generation Model Enhanced by Evolutionary Optimization of Model Merging', venue: 'Artificial Intelligence in Medicine, 180, 103482', year: 2026, links: [{ name: 'DOI', url: 'https://doi.org/10.1016/j.artmed.2026.103482' }, { name: 'Code', url: 'https://github.com/kAIto47802/JRadiEvo' }] },
     ],
   },
   {
