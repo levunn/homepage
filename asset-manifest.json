@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/homepage/static/css/main.e3422d03.css",
-    "main.js": "/homepage/static/js/main.3be0b44d.js",
+    "main.css": "/homepage/static/css/main.f38e0073.css",
+    "main.js": "/homepage/static/js/main.6b9c5b2f.js",
     "static/media/IMG_7206.jpg": "/homepage/static/media/IMG_7206.e3b3d2295199523e88b5.jpg",
     "static/media/IMG_7387.jpg": "/homepage/static/media/IMG_7387.b1086d9b3940763d0247.jpg",
     "static/media/IMG_6705.jpg": "/homepage/static/media/IMG_6705.db4a96938fb00e9e00e9.jpg",
@@ -25,12 +25,14 @@
     "static/media/earth_normal_2048.jpg": "/homepage/static/media/earth_normal_2048.4757980b7fc36ed41ca5.jpg",
     "static/media/earth_clouds_1024.png": "/homepage/static/media/earth_clouds_1024.5f945f68a64d7addbdd4.png",
     "static/media/me.png": "/homepage/static/media/me.43300c123b8463564843.png",
+    "static/media/flaretracker.png": "/homepage/static/media/flaretracker.5062e57859ef29046141.png",
+    "static/media/lab_logo.svg": "/homepage/static/media/lab_logo.52ec980d29ceb00303dfc9306c14995d.svg",
     "index.html": "/homepage/index.html",
-    "main.e3422d03.css.map": "/homepage/static/css/main.e3422d03.css.map",
-    "main.3be0b44d.js.map": "/homepage/static/js/main.3be0b44d.js.map"
+    "main.f38e0073.css.map": "/homepage/static/css/main.f38e0073.css.map",
+    "main.6b9c5b2f.js.map": "/homepage/static/js/main.6b9c5b2f.js.map"
   },
   "entrypoints": [
-    "static/css/main.e3422d03.css",
-    "static/js/main.3be0b44d.js"
+    "static/css/main.f38e0073.css",
+    "static/js/main.6b9c5b2f.js"
   ]
 }
