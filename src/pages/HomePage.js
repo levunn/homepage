@@ -9,14 +9,14 @@ import Globe from '../components/Globe';
 import profileImage from '../assets/profile/me.png';
 import flareLogo from '../assets/logo/flaretracker.png';
 import labLogo from '../assets/logo/lab_logo.svg';
-
-// data.js の logo の名前と画像ファイルの対応
-const logos = { flaretracker: flareLogo, lab: labLogo };
 import { c } from '../theme';
 import {
   profile, me, education, publications, projects, tools,
   experience, awards, skills, service, extras,
 } from '../data';
+
+// data.js の logo の名前と画像ファイルの対応
+const logos = { flaretracker: flareLogo, lab: labLogo };
 
 // セクション見出し（小さめの大文字と細い線だけにする）
 function Section({ id, title, children }) {
