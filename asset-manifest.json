@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/homepage/static/css/main.f898d1a8.css",
-    "main.js": "/homepage/static/js/main.7d63c70e.js",
+    "main.css": "/homepage/static/css/main.e3422d03.css",
+    "main.js": "/homepage/static/js/main.3be0b44d.js",
     "static/media/IMG_7206.jpg": "/homepage/static/media/IMG_7206.e3b3d2295199523e88b5.jpg",
     "static/media/IMG_7387.jpg": "/homepage/static/media/IMG_7387.b1086d9b3940763d0247.jpg",
     "static/media/IMG_6705.jpg": "/homepage/static/media/IMG_6705.db4a96938fb00e9e00e9.jpg",
@@ -24,15 +24,13 @@
     "static/media/earth_atmos_2048.jpg": "/homepage/static/media/earth_atmos_2048.1d03374b348d40e2fe53.jpg",
     "static/media/earth_normal_2048.jpg": "/homepage/static/media/earth_normal_2048.4757980b7fc36ed41ca5.jpg",
     "static/media/earth_clouds_1024.png": "/homepage/static/media/earth_clouds_1024.5f945f68a64d7addbdd4.png",
-    "static/media/earth_specular_2048.jpg": "/homepage/static/media/earth_specular_2048.7c4c15698b5c37e69fc0.jpg",
     "static/media/me.png": "/homepage/static/media/me.43300c123b8463564843.png",
-    "static/media/utokyo_logo.png": "/homepage/static/media/utokyo_logo.9e7144f7fdda76a52a35.png",
     "index.html": "/homepage/index.html",
-    "main.f898d1a8.css.map": "/homepage/static/css/main.f898d1a8.css.map",
-    "main.7d63c70e.js.map": "/homepage/static/js/main.7d63c70e.js.map"
+    "main.e3422d03.css.map": "/homepage/static/css/main.e3422d03.css.map",
+    "main.3be0b44d.js.map": "/homepage/static/js/main.3be0b44d.js.map"
   },
   "entrypoints": [
-    "static/css/main.f898d1a8.css",
-    "static/js/main.7d63c70e.js"
+    "static/css/main.e3422d03.css",
+    "static/js/main.3be0b44d.js"
   ]
 }
