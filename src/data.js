@@ -7,9 +7,9 @@ export const profile = {
   affiliation: 'University of Nevada, Reno',
   bio: 'I develop deep learning methods that turn coarse satellite imagery into detailed, near-real-time wildfire maps. My work combines computer vision, super-resolution, and remote sensing.',
   interests: ['Wildfire monitoring', 'Super-resolution', 'Satellite remote sensing', 'Computer vision'],
-  // CVを更新したらGoogle Driveのリンクを差し替える
-  cvUrl: 'https://drive.google.com/file/d/1PGCCAPlTPLro2SC5a31DtZATz6Inz6Se/view?usp=sharing',
-  email: 'ryotayagi.ry.8877 [at] gmail.com',
+  // CVは public/CV_Yagi_Ryota.pdf を差し替えれば更新される
+  cvUrl: `${process.env.PUBLIC_URL}/CV_Yagi_Ryota.pdf`,
+  email: 'ryagi [at] unr.edu',
   links: {
     scholar: 'https://scholar.google.com/citations?user=MygjhWsAAAAJ&hl=en',
     github: 'https://github.com/levunn',
@@ -30,6 +30,7 @@ export const me = 'R. Yagi';
 export const publications = [
   {
     group: 'Journal Articles',
+    prefix: 'J',
     items: [
       { authors: 'R. Yagi, M. Badhan, M. Bavandpour, K. Shamsaei, D. Or, G. Bebis, N. P. Lareau, Q. Huang, H. Ebrahimian', title: 'Near-Real-Time Wildfire Segmentation and Brightness Temperature Estimation from Geostationary Satellite Imagery Using Deep Learning', venue: 'Fire', year: 2026, links: [] },
       { authors: 'K. Baba, S. Kodera, R. Yagi, J. Takahashi, R. Kishikawa, J. Ishida, N. Takeda', title: 'JRadiEvo: A Japanese Radiology Report Generation Model Enhanced by Evolutionary Optimization of Model Merging', venue: 'Artificial Intelligence in Medicine', year: 2026, links: [] },
@@ -37,6 +38,7 @@ export const publications = [
   },
   {
     group: 'Conference & Workshop Papers',
+    prefix: 'C',
     items: [
       { authors: 'R. Yagi, G. Bebis, D. Or, H. Ebrahimian', title: 'Joint GOES-to-VIIRS Super-Resolution and Fire Segmentation for Near-Real-Time Wildfire Monitoring', venue: 'ICFFR', year: 2026, tag: 'Oral', links: [] },
       { authors: 'K. Baba, R. Yagi, J. Takahashi, R. Kishikawa, S. Kodera', title: 'JRadiEvo: A Japanese Radiology Report Generation Model Enhanced by Evolutionary Optimization of Model Merging', venue: 'NeurIPS Workshop AIM-FM', year: 2024, tag: 'Poster', links: [{ name: 'arXiv', url: 'https://arxiv.org/abs/2411.09933' }] },
@@ -52,18 +54,21 @@ export const publications = [
   },
   {
     group: 'Manuscripts in Preparation',
+    prefix: 'M',
     items: [
       { authors: 'R. Yagi, G. Bebis, H. Ebrahimian', title: 'Minute-Scale Reconstruction of Historical Wildfire Progression via Scene-Level Super-Resolution of Geostationary Imagery', venue: 'In preparation', links: [] },
     ],
   },
   {
     group: 'Preprints',
+    prefix: 'P',
     items: [
       { authors: 'R. Yagi', title: 'Extending Dataset Pruning to Object Detection: A Variance-based Approach', venue: 'arXiv', year: 2025, links: [{ name: 'arXiv', url: 'https://arxiv.org/abs/2505.17245' }] },
     ],
   },
   {
     group: 'Oral Presentations',
+    prefix: 'O',
     items: [
       { authors: 'R. Yagi, G. Bebis, H. Ebrahimian', title: 'Recovering Fine Scale Fire Detail from Coarse Geostationary Observations Using Deep Learning', venue: 'AGU Fall Meeting', year: 2026, links: [] },
       { authors: 'R. Yagi, M. Bavandpour, G. Bebis, D. Or, H. Ebrahimian', title: 'Near-Real-Time Monitoring of WUI Fires Using Super-Resolved GOES Imagery', venue: 'SFPE WUI Fire Engineering Summit', year: 2026, links: [] },

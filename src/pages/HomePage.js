@@ -108,18 +108,24 @@ function HomePage() {
           {publications.map((g) => (
             <div key={g.group}>
               <h3 className="text-sm font-semibold mb-2" style={{ color: c.text }}>{g.group}</h3>
-              <ul className="space-y-3">
-                {g.items.map((p) => (
-                  <li key={p.title + p.venue} className="text-sm leading-relaxed" style={{ color: c.sub }}>
-                    <span className="block text-base" style={{ color: c.text }}>{p.title}</span>
-                    <Authors text={p.authors} />
-                    <span className="block">
-                      <em>{p.venue}</em>{p.year ? `, ${p.year}` : ''}{p.tag ? ` (${p.tag})` : ''}
-                      {p.links.map((l) => (
-                        <a key={l.name} href={l.url} target="_blank" rel="noopener noreferrer"
-                           className="ml-2 hover:underline" style={{ color: c.link }}>[{l.name}]</a>
-                      ))}
+              <ul className="space-y-4">
+                {g.items.map((p, i) => (
+                  <li key={p.title + p.venue} className="flex gap-3 text-sm leading-relaxed" style={{ color: c.sub }}>
+                    {/* 番号は左の列に固定幅で置き、本文の頭をそろえる */}
+                    <span className="w-9 flex-shrink-0 font-semibold pt-0.5" style={{ color: c.accent }}>
+                      [{g.prefix}{i + 1}]
                     </span>
+                    <div>
+                      <span className="block text-base" style={{ color: c.text }}>{p.title}</span>
+                      <Authors text={p.authors} />
+                      <span className="block">
+                        <em>{p.venue}</em>{p.year ? `, ${p.year}` : ''}{p.tag ? ` (${p.tag})` : ''}
+                        {p.links.map((l) => (
+                          <a key={l.name} href={l.url} target="_blank" rel="noopener noreferrer"
+                             className="ml-2 hover:underline" style={{ color: c.link }}>[{l.name}]</a>
+                        ))}
+                      </span>
+                    </div>
                   </li>
                 ))}
               </ul>
