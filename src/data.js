@@ -9,7 +9,7 @@ export const profile = {
   interests: ['Wildfire monitoring', 'Super-resolution', 'Satellite remote sensing', 'Computer vision'],
   // CVは public/CV_Yagi_Ryota.pdf を差し替えれば更新される
   cvUrl: `${process.env.PUBLIC_URL}/CV_Yagi_Ryota.pdf`,
-  email: 'ryotayagi.ry.8877 [at] gmail.com',
+  email: 'ryagi [at] unr.edu',
   links: {
     scholar: 'https://scholar.google.com/citations?user=MygjhWsAAAAJ&hl=en',
     github: 'https://github.com/levunn',
